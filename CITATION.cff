@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata below."
+title: "Geospatial assessment of transport infrastructure exposure to river flooding in Landkreis Freising"
+type: software
+authors:
+  - family-names: Islam
+    given-names: "Md. Towfikul"
+version: 1.0.0
+keywords:
+  - flood exposure
+  - critical infrastructure
+  - transport networks
+  - QGIS
+  - R
+  - Freising
