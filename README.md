@@ -69,7 +69,7 @@ The repository includes the seven prepared spatial inputs needed by the R script
 
 4. In QGIS, open [the reduced publication project](04_QGIS/P01_Flood_Exposure_Freising_Publication.qgz) to inspect the eight local spatial layers. The original LfU live WMS is not required for opening this copy. [Visual comparison evidence and credits](10_Documentation/Flood_Extent_Plausibility_Check/README.md) explain how the optional official reference was used.
 
-The author reran the original R scripts from the saved processed inputs and recorded successful checks and matching CSV/GeoPackage exports. The full raw-data-to-output QGIS workflow has not been independently rerun. The reduced QGIS project has been checked for local source references; a graphical opening check is still required on the author's machine before release.
+The author reran the original R scripts from the saved processed inputs and recorded successful checks and matching CSV/GeoPackage exports. The full raw-data-to-output QGIS workflow has not been independently rerun. The reduced QGIS project was checked for local source references and opened successfully on the author's machine.
 
 ## Repository contents
 
